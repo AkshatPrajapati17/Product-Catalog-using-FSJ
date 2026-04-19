@@ -55,7 +55,7 @@
             <div class="detail-info">
                 <span class="detail-category animate-in"><%= product.getCategory() %></span>
                 <h1 class="detail-title animate-in"><%= product.getName() %></h1>
-                <div class="detail-price animate-in">$<%= df.format(product.getPrice()) %></div>
+                <div class="detail-price animate-in">₹<%= df.format(product.getPrice()) %></div>
 
                 <div class="detail-meta animate-in">
                     <div class="detail-meta-item">

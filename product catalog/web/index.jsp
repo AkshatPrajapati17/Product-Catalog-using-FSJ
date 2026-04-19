@@ -14,7 +14,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Browse our premium collection of handcrafted furniture. Chairs, tables, sofas, beds, cabinets and shelves.">
-    <title>Furnique — Premium Furniture Catalog</title>
+    <title>Decornest — Premium Furniture Catalog</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -24,7 +24,7 @@
         <div class="container">
             <a href="products" class="navbar-brand">
                 <div class="logo-icon">&#9670;</div>
-                Furnique
+                Decornest
             </a>
             <div class="navbar-actions">
                 <a href="add-product" class="btn btn-primary" id="addProductBtn">
@@ -94,7 +94,7 @@
                             <p class="card-desc"><%= p.getDescription() != null ? p.getDescription() : "" %></p>
                             <div class="card-footer">
                                 <div class="card-price">
-                                    $<%= df.format(p.getPrice()) %>
+                                    ₹<%= df.format(p.getPrice()) %>
                                 </div>
                                 <div class="card-actions">
                                     <a href="product?id=<%= p.getId() %>" class="action-btn" title="View Details">&#128065;</a>
@@ -138,7 +138,7 @@
     <!-- ── Footer ──────────────────────────────────────── -->
     <footer class="footer">
         <div class="container">
-            &copy; 2026 Furnique. Premium Furniture Catalog.
+            &copy; 2026 Decornest. Premium Furniture Catalog.
         </div>
     </footer>
 

@@ -75,7 +75,7 @@
 
                     <!-- Price -->
                     <div class="form-group">
-                        <label for="price">Price ($) *</label>
+                        <label for="price">Price (₹) *</label>
                         <input type="number" id="price" name="price"
                                step="0.01" min="0"
                                value="<%= product.getPrice() %>" required>
